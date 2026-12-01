@@ -15,7 +15,7 @@ This tool applies **live, memory-only (RAM) optimizations** directly to your And
    * Go to **Settings → About phone** and tap **Build number** 7 times to unlock Developer Options.
    * Go to **Settings → System → Developer options** and enable **USB debugging**.
 3. **PC Connection:** Connect your phone to your Windows PC via USB cable (or Wireless ADB) and tap **Allow** on the *"Allow USB debugging?"* prompt on your phone screen.
-
+4. ** download the above tweaks.ps1 file into ur computer.
 ---
 
 ## 🔐 Step 1: Grant Root (`su`) Access to ADB Shell
